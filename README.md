@@ -14,13 +14,13 @@ This repo is a Claude Code marketplace with two plugins:
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install push-notes --marketplace humanikio/push-notes
-/plugin install push-notes-pane --marketplace humanikio/push-notes
+/plugin install push-notes --marketplace tylerthomlinson/push-notes
+/plugin install push-notes-pane --marketplace tylerthomlinson/push-notes
 ```
 
 Answer `y` to add the marketplace, then pick a scope. The second line is optional.
 
-From a shell: `claude plugin install push-notes --marketplace humanikio/push-notes`
+From a shell: `claude plugin install push-notes --marketplace tylerthomlinson/push-notes`
 
 ## License
 

@@ -9,7 +9,7 @@ Install it alongside `push-notes`, which carries the skill. When this plugin is 
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install push-notes-pane --marketplace humanikio/push-notes
+/plugin install push-notes-pane --marketplace tylerthomlinson/push-notes
 ```
 
 Answer `y` to add the marketplace if asked, then pick a scope.
@@ -59,7 +59,7 @@ The `enforce` setting decides what happens when an agent runs `git commit` or `g
 Set it in `/config` (the push-notes-pane row), or when installing:
 
 ```
-claude plugin install push-notes-pane --marketplace humanikio/push-notes --config enforce=block
+claude plugin install push-notes-pane --marketplace tylerthomlinson/push-notes --config enforce=block
 ```
 
 
