@@ -9,12 +9,12 @@ This plugin is a skill, written in Markdown, with no hooks and no scripts. It te
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install push-notes --marketplace humanikio/push-notes
+/plugin install push-notes --marketplace tylerthomlinson/push-notes
 ```
 
 Answer `y` to add the marketplace, then pick a scope (user scope loads it in every session).
 
-From a shell: `claude plugin install push-notes --marketplace humanikio/push-notes`
+From a shell: `claude plugin install push-notes --marketplace tylerthomlinson/push-notes`
 
 ## Needs
 
